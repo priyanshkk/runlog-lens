@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "runlog-lens"
+version = "0.1.0"
+description = "Offline CI run-log analyzer for failure causes, flaky checks and slow steps"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "priyanshkk" }]
+keywords = ["ci", "ci-cd", "sre", "devops", "logs", "flaky-tests", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Testing",
+  "Topic :: System :: Systems Administration",
+]
+urls = { Homepage = "https://priyanshkk.github.io/", Repository = "https://github.com/priyanshkk/runlog-lens" }
+
+[project.scripts]
+runlog-lens = "runlog_lens.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["runlog_lens*"]

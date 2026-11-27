@@ -1,0 +1,13 @@
+2026-11-27T09:01:02Z Run npm test
+> app@1.0.0 test
+> vitest run
+
+ FAIL  tests/sum.test.js > adds numbers
+AssertionError: expected 3 to be 4
+    at tests/sum.test.js:8:20
+Traceback (most recent call last):
+  File "app.py", line 10, in <module>
+    raise ValueError("bad config")
+ValueError: bad config
+npm ERR! code 1
+Process completed with exit code 1

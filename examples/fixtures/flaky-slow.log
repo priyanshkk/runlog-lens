@@ -1,0 +1,4 @@
+2026-11-27T09:03:00Z Run integration suite (94.2s)
+[retry] test_payment_retry passed on second attempt
+WARNING: flaky test detected in checkout.spec.ts
+2026-11-27T09:04:34Z Run docker build --tag app . | 120s
